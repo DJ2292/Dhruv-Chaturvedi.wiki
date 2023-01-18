@@ -1,6 +1,6 @@
-# Heading 1
+# Information about specific animals
 
-Here is my text.
+Go through the table and understand specific animals size,and a brief description.
 
 | Animal | Size| Description |
 | --- | --- | --- |
