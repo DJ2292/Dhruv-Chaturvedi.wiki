@@ -2,6 +2,11 @@
 
 Here is my text.
 
+| Animal | Size| Description |
+| --- | --- | --- |
+| Cats | in head-to-body length and 23–25 cm (9–10 in)  | Domestic cats are usually white, black, yellow, or gray and sometimes have markings of a different colour |
+| Dogs | 15 – 110 cm| A dog is a domestic mammal of the family Canidae and the order Carnivora.  Dogs are a subspecies of the gray wolf, and they are also related to foxes and jackals. Dogs are one of the two most ubiquitous and most popular domestic animals in the world |
+| Crow | They measure 40–53 cm (16–21 in) in length| Crows are large birds with shiny black feathers. They often live together in large families. They are known for their loud voices and their intelligence. These clever, curious birds have a reputation as thieves and pranksters|
 ## Heading 2
 
 ### Heading 3
