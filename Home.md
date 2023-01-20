@@ -26,6 +26,8 @@ Go through the table and understand specific animals size,and a brief descriptio
 
 Welcome to the Dhruv-Chaturvedi wiki!
 
+Email
+
 [dhruvjchaturvedi@gmail.com](mailto:dhruvjchaturvedi@gmail.com)
 
 [For More Info](https://www.youtube.com/watch?v=7GM8aDum1JU)
