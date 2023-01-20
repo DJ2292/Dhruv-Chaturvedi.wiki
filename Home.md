@@ -1,6 +1,6 @@
 # Table of contents.
 1. [My Topic Title](#Information-about-specific-animals)
-2. [My topic subtitle](#Heading-2[youtube link](https://www.youtube.com/watch?v=7GM8aDum1JU))
+2. [My topic subtitle](#Heading-2)
 
 
 
@@ -27,3 +27,5 @@ Go through the table and understand specific animals size,and a brief descriptio
 Welcome to the Dhruv-Chaturvedi wiki!
 
 [dhruvjchaturvedi@gmail.com](mailto:dhruvjchaturvedi@gmail.com)
+
+[For More Info](https://www.youtube.com/watch?v=7GM8aDum1JU)
