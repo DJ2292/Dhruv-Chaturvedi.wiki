@@ -21,6 +21,8 @@ Go through the table and understand specific animals size,and a brief descriptio
 
 ### Heading 3
 
+![](cat.jpg)
+
 
 
 
