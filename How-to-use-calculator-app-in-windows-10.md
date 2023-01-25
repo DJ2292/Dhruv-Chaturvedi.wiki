@@ -33,7 +33,7 @@ In this section you will find the detailed information on how to use a calculato
 
 Once you are inside the calculator, it will look like this. It has buttons with numbers and symbols and a display.
 
-
+![](https://github.com/DJ2292/Dhruv-Chaturvedi/blob/cef1c8b88aa41cbbe1a294a0b4d1f9b73d1b31df/Win%2010%20Calculator.jpg)
 
 ## Example
 
