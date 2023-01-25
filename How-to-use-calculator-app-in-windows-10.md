@@ -11,7 +11,7 @@ How to use a calculator using windows 10.
 
 ## Summary
 
-In this section you will find the details information on how to use a calculator application.
+In this section you will find the detailed information on how to use a calculator application.
 
 ## Prerequisites
 
