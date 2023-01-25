@@ -27,6 +27,8 @@ In this section you will find the detailed information on how to use a calculato
 4. Click on it to start it.
 
 
+
+
 ## Result
 
 Once you are inside the calculator, it will look like this. It has buttons with numbers and symbols and a display.
