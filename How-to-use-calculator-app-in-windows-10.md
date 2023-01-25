@@ -55,4 +55,6 @@ In this section we will provide step-by-step examples on how to add and deduct/s
 
 For more information about how to use calculator application in detail, please visit the youtube link for a short informational video.
 
+![](https://github.com/DJ2292/Dhruv-Chaturvedi/blob/32c89a39299d773d902caa0be424b0658ea2f5e4/Calculator%20thumbnail.PNG)
+
 
