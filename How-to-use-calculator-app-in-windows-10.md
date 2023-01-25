@@ -26,7 +26,7 @@ In this section you will find the detailed information on how to use a calculato
 3. Find the calculator application
 4. Click on it to start it.
 
-![](https://github.com/DJ2292/Dhruv-Chaturvedi/blob/6a5fb3e05a9635f41817525f22460420a6c8c8fb/Steps%20to%20use%20Calculator.png)
+
 
 
 ## Result
