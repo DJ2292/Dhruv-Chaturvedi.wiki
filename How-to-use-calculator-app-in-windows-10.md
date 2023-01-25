@@ -33,6 +33,8 @@ In this section you will find the detailed information on how to use a calculato
 
 Once you are inside the calculator, it will look like this. It has buttons with numbers and symbols and a display.
 
+
+
 ## Example
 
 In this section we will provide step-by-step examples on how to add and deduct/subtract numbers by using the Calculator app. First we will explain how to add 2 and 5. Then we will explain how to subtract 2 from 5. Note that every symbol you tap on is displayed in the input box(display)
