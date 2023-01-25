@@ -50,3 +50,9 @@ In this section we will provide step-by-step examples on how to add and deduct/s
 3. Tap number 2 button.
 4. Tap = symbol button.
 5. The calculated result is 3 and you can see it on the display.
+
+# Reference
+
+For more information about how to use calculator application in detail, please visit the youtube link for a short informational video.
+
+
